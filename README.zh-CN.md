@@ -28,10 +28,10 @@ npx skills add full-stack-skills/vue-ui-skills
 
 | 技能 | 描述 |
 |------|------|
-| `bootstrap-vue3` | Provides comprehensive guidance for Bootstrap Vue 3 component library including Bootstrap components, grid system, ut... |
-| `element-plus-vue3` | Provides comprehensive guidance for Element Plus Vue 3 component library including installation, components, themes, ... |
-| `layui-vue3` | Provides comprehensive guidance for Layui Vue component library including components, layer dialogs, and utilities. U... |
-| `vant-vue3` | Provides structured guidance for Vant of Vue 3.0. Use when the user needs Vant with Vue 3, asks about mobile UI compo... |
+| `vue-3-bootstrap` | Provides comprehensive guidance for Bootstrap Vue 3 component library including Bootstrap components, grid system, ut... |
+| `vue-3-element-plus` | Provides comprehensive guidance for Element Plus Vue 3 component library including installation, components, themes, ... |
+| `vue-3-layui` | Provides comprehensive guidance for Layui Vue component library including components, layer dialogs, and utilities. U... |
+| `vue-3-vant` | Provides structured guidance for Vant of Vue 3.0. Use when the user needs Vant with Vue 3, asks about mobile UI compo... |
 
 ## 🤖 支持的智能体
 

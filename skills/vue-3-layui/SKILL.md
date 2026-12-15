@@ -1,5 +1,5 @@
 ---
-name: layui-vue3
+name: vue-3-layui
 description: Provides comprehensive guidance for Layui Vue component library including components, layer dialogs, and utilities. Use when the user asks about Layui Vue, needs to use Layui components in Vue 3, or implement UI components.
 license: Apache-2.0
 ---

@@ -1,5 +1,5 @@
 ---
-name: element-plus-vue3
+name: vue-3-element-plus
 description: Provides comprehensive guidance for Element Plus Vue 3 component library including installation, components, themes, internationalization, and API reference. Use when the user asks about Element Plus for Vue 3, needs to build Vue 3 applications with Element Plus, or customize component styles.
 license: Apache-2.0
 ---

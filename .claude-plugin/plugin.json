@@ -10,9 +10,9 @@
   "repository": "https://github.com/full-stack-skills/vue-ui-skills",
   "source": "./",
   "skills": [
-    "./skills/bootstrap-vue3",
-    "./skills/element-plus-vue3",
-    "./skills/layui-vue3",
-    "./skills/vant-vue3"
+    "./skills/vue-3-bootstrap",
+    "./skills/vue-3-element-plus",
+    "./skills/vue-3-layui",
+    "./skills/vue-3-vant"
   ]
 }
